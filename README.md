@@ -9,7 +9,7 @@
 
 240p/360p videoları 720p veya 1080p'ye çıkarır. Yüz tespiti yaparak yüzleri özel olarak iyileştirir.
 
-![Video Upscaler Screenshot](docs/screenshot.png)
+
 
 ---
 
@@ -207,3 +207,4 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 <p align="center">
   <b>⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!</b>
 </p>
+
