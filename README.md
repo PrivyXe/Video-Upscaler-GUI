@@ -38,8 +38,8 @@
 ### Adım 1: Depoyu Klonla
 
 ```bash
-git clone https://github.com/PrivyXe/video-upscaler.git
-cd video-upscaler
+git clone https://github.com/PrivyXe/Video-Upscaler-GUI-main.git
+cd Video-Upscaler-GUI-main
 ```
 
 ### Adım 2: Bağımlılıkları Kur
@@ -207,5 +207,6 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 <p align="center">
   <b>⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!</b>
 </p>
+
 
 
