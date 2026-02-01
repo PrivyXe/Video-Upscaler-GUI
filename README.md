@@ -38,7 +38,7 @@
 ### Adım 1: Depoyu Klonla
 
 ```bash
-git clone https://github.com/kullanici/video-upscaler.git
+git clone https://github.com/PrivyXe/video-upscaler.git
 cd video-upscaler
 ```
 
@@ -207,4 +207,5 @@ Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
 <p align="center">
   <b>⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!</b>
 </p>
+
 
